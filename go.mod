@@ -3,7 +3,7 @@ module github.com/felipeinoue0/crower
 go 1.25.4
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	github.com/go-text/typesetting v0.3.5
 	github.com/mattn/go-runewidth v0.0.24
 	github.com/minio/selfupdate v0.6.0
